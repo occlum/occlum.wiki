@@ -59,6 +59,6 @@ The assembly code is as following:
 	    // %bnd2 = [cfi_label, cfi_label]
 	    popq %r10
 	    movq (%r10), %r11
-	    bndcl %r10, %bnd2
-	    bndcu %r10, %bnd2
+	    bndcl %r11, %bnd2
+	    bndcu %r11, %bnd2
 	    jmpq *%r10
