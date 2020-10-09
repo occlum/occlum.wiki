@@ -1,4 +1,4 @@
-Thank you to report an issue to make Occlum better. Below is a bug template. 
+Thank you for reporting an issue to make Occlum better. Below is a bug template. 
 
 ----
 <!--- Provide a general summary of the issue in the Title above -->
