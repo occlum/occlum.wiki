@@ -6,3 +6,6 @@
 
 ### Q: Is there a way to share memory between an Enclave with Occlum instance?
 + A: No, Occlum does not support shared memory with other Occlum instances or enclaves.
+
+### Q: How many CPU cores can be used inside Occlum/Enclave?
++ A: The host OS manages the CPU resource, and doing the scheduling. So it is totally controlled by host OS that how many cpus are running the applications inside Occlum.  
